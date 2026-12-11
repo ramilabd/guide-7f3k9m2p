@@ -26,3 +26,12 @@
 
 /* Settings gear icon used in instruction steps */
 .gear-icon{display:inline-block;color:#397db4;font-size:1.15em;line-height:0;vertical-align:-.08em}
+
+/* VPN protocol comparison table */
+.table-wrap{width:100%;overflow-x:auto;margin:12px 0}
+.protocol-table{width:100%;border-collapse:collapse;background:#fff;font-size:13px;line-height:1.5}
+.protocol-table th,.protocol-table td{padding:11px 12px;text-align:left;vertical-align:top;border:1px solid #e3e9ef}
+.protocol-table thead th{background:#edf3f8;color:#29425c;font-weight:700}
+.protocol-table tbody th{background:#f7f9fb;color:#40546a;font-weight:700;min-width:135px}
+.protocol-table td{color:#586a7d}
+@media(max-width:520px){.protocol-table{min-width:590px}.protocol-table th,.protocol-table td{padding:9px 10px}}
