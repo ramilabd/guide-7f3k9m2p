@@ -23,3 +23,6 @@
 .app-item li{padding:2px 0;color:#586a7d;font-size:13px;line-height:1.5}
 .app-item li::marker{color:#5288b5}
 @media(max-width:520px){.app-item summary{padding:12px;font-size:13px}.app-item ul{grid-template-columns:1fr;padding-left:44px;gap:3px}}
+
+/* Settings gear icon used in instruction steps */
+.gear-icon{display:inline-block;color:#397db4;font-size:1.15em;line-height:0;vertical-align:-.08em}
