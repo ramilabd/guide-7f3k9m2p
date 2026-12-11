@@ -6,11 +6,12 @@
     const response = await fetch(link.href, { method: "HEAD", cache: "no-store" });
     if (response.ok) {
       link.hidden = false;
-      status.textContent = "Актуальный файл доступен для скачивания.";
+      status.textContent = "Файл доступен для скачивания.";
     } else {
-      status.textContent = "Файл пока не опубликован.";
+      link.hidden = true;
+      status.textContent = "Файл пока недоступен. Попробуйте позже.";
     }
   } catch (_) {
-    status.textContent = "Не удалось проверить наличие файла. Попробуйте обновить страницу.";
+    status.textContent = "Не удалось проверить файл. Если кнопка доступна, попробуйте скачать его.";
   }
 })();
